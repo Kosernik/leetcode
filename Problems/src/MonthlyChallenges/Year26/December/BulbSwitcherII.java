@@ -47,7 +47,7 @@ public class BulbSwitcherII {
         }
 
         Set<Integer> uniques = new HashSet<>();
-        helper(mask, presses, new HashMap<>(), uniques);
+        helper(mask, Math.min(presses, 16), new HashMap<>(), uniques);
         return uniques.size();
     }
 
